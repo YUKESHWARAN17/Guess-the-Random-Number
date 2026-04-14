@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Game</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <h1 class="h1">Guess the Random Number [ From 1 To 10 ]</h1>
+    <div class="div">
+        <input class="inputBox" id="enteredNumber" placeholder="Enter the Random Number"> <br>
+
+        <button class="button" onclick="checking()">Check</button>
+        
+        <p class="result" id="result">Result</p>
+
+    </div>
+
+</body>
+
+<script>
+
+    var enteredNumber = document.getElementById("enteredNumber")
+    var result = document.getElementById("result")
+
+    function checking() {
+        var randomNumber = Math.floor(Math.random() * 10) + 1
+        console.log(randomNumber);
+
+        var guessedNumber = enteredNumber.value
+        if (guessedNumber == randomNumber) {
+            console.log("You are Right");
+            result.textContent = " Result : You Won"
+            alert(" Congrats, You Guessed the Correct Number")
+            
+
+        }
+        else {
+            console.log("You are Wrong");
+            result.textContent = "Result : You loss"
+            alert("Sorry, your guess is wrong,Better luck next time ")
+
+
+
+        }
+    }
+
+</script>
+
+</html>

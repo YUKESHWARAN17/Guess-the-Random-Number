@@ -1,0 +1,44 @@
+.h1{
+    
+    width: fit-content;
+    margin:20px auto;
+    padding: 10px 20px;
+    background-color: gray;
+    color: paleturquoise;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.div{
+    width: fit-content;
+    margin: auto;
+    padding: 10px 20px;
+    background-color:paleturquoise;
+    border-radius: 5px;
+    align-items: center;
+
+
+}
+
+.div input{
+    padding: 10px 20px;
+}
+
+.div button{
+    margin-top: 20px;
+    font-size: large;
+    padding: 10px 20px;
+
+}
+
+.div p{
+    font-size: larger;
+    border: solid gray;
+    padding: 10px;
+  
+}
+
+body{
+    background-color: rgba(128, 128, 128, 0.413);
+    
+}
